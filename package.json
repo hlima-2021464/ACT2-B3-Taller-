@@ -1,0 +1,13 @@
+{
+  "name": "actividad-2-iva",
+  "version": "1.0.0",
+  "description": "Calculo de IVA, Subtotal y Total con TypeScript",
+  "type": "module",
+  "scripts": {
+    "start": "pnpm exec tsc && node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
